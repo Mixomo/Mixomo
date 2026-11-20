@@ -54,10 +54,13 @@ A Windows WebUI for VoxCPM voice cloning and fine-tuning, with dataset preparati
 **[Seed-VR-2.5-Easy-GUI](https://github.com/Mixomo/Seed-VR-2.5-Easy-GUI)**
 A lightweight Windows interface for Seed-VR 2.5 image restoration and enhancement, designed to expose the model's image-focused workflow without the complexity of the underlying research environment.
 
-### Music
+### Audio - Music
 
 **[XLance-MSR_Easy_Install](https://github.com/Mixomo/XLance-MSR_Easy_Install)**
 A streamlined Windows installation workflow for XLance-MSR, making modern AI music source-separation models easier to set up and run locally.
+
+**[TIGER-audio-extraction-local](https://github.com/Mixomo/TIGER-audio-extraction-local)**
+Separate dialogue, music and sound effects, or untangle two overlapping voices, from any audio or video file. Runs entirely on your own NVIDIA GPU.
 
 ---
 
