@@ -62,6 +62,9 @@ A streamlined Windows installation workflow for XLance-MSR, making modern AI mus
 **[TIGER-audio-extraction-local](https://github.com/Mixomo/TIGER-audio-extraction-local)**
 Separate dialogue, music and sound effects, or untangle two overlapping voices, from any audio or video file. Runs entirely on your own NVIDIA GPU.
 
+**[Parla Studio](https://github.com/Mixomo/Parla-Studio)**
+AI-assisted dialogue toolkit for Windows: level voices, build TTS datasets, identify speakers and censor words, all locally on your GPU.
+
 ---
 
 ## ✦ LLM PROJECTS
