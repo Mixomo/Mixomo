@@ -97,3 +97,6 @@ A reworked Windows build of Equalizer APO with native VST3 support and an expand
 
 **[Virtual-HDR-OSD-for-Windows-11](https://github.com/Mixomo/Virtual-HDR-OSD-for-Windows-11)**
 A Windows 11 utility that provides an on-screen control layer for HDR workflows, designed to make display and HDR adjustments accessible without relying entirely on monitor hardware controls.
+
+**[PCSX2 XeSS-FG](https://github.com/Mixomo/pcsx2-XeSS-FG)**
+PCSX2 is a free and open-source PlayStation 2 emulator. This fork adds frame generation with Intel XeSS Frame Generation (XeSS-FG), fed with motion vectors rebuilt from the GS draws.
