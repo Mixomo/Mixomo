@@ -105,4 +105,4 @@ A fast, native screen recorder for Windows — hardware encoding, multi-track au
 PCSX2 is a free and open-source PlayStation 2 emulator. This fork adds frame generation with Intel XeSS Frame Generation (XeSS-FG), fed with motion vectors rebuilt from the GS draws.
 
 **[NFS-XtendedInput-Rumble](https://github.com/Mixomo/NFS-XtendedInput-Rumble)**
-his repository is based on the Xtended Input plugins by Lovro Pleše, NFS-XtendedInput and NFSU-XtendedInput. It does only three things: puts the author's two projects together in a single repository, adds rumble support for XInput controllers and fixes the engine sound of Underground 2 at high framerates.
+This repository is based on the Xtended Input plugins by Lovro Pleše, NFS-XtendedInput and NFSU-XtendedInput. It does only three things: puts the author's two projects together in a single repository, adds rumble support for XInput controllers and fixes the engine sound of Underground 2 at high framerates.
