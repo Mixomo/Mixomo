@@ -65,6 +65,9 @@ Separate dialogue, music and sound effects, or untangle two overlapping voices, 
 **[Parla Studio](https://github.com/Mixomo/Parla-Studio)**
 AI-assisted dialogue toolkit for Windows: level voices, build TTS datasets, identify speakers and censor words, all locally on your GPU.
 
+**[Tsumugi Studio](https://github.com/Mixomo/tsumugi-studio)**
+A local, GPU-accelerated studio that turns any song into MIDI. Drop an audio file, pick a separation model, and get a merged MIDI, one MIDI per separated stem, the separated stems, a piano roll, a score, and an optional chord and genre analysis.
+
 ---
 
 ## ✦ LLM PROJECTS
